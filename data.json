@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-29T00:31:45.617013+00:00",
+  "updated": "2026-11-29T07:54:28.377874+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
-    "record": "8-4",
+    "record": "9-4",
     "conference_record": "6-3",
-    "streak": "L12"
+    "streak": "W13"
   },
   "next_game": {
-    "opponent": "Incarnate Word",
-    "date": "Nov 28 (Sat)",
-    "time": "6 PM",
-    "venue": "Washington-Grizzly Stadium, Missoula, Mont.",
+    "opponent": "#2 Tarleton State",
+    "date": "Dec 5 (Sat)",
+    "time": "2 PM (MT)",
+    "venue": "Away",
     "url": "https://gogriz.com/sports/football/schedule"
   },
   "schedule": [
@@ -114,8 +114,16 @@
       "date": "Nov 28 (Sat)",
       "opponent": "Incarnate Word",
       "location": "Home",
-      "result": "",
+      "result": "W 48-32",
       "time": "6 PM",
+      "conference": false
+    },
+    {
+      "date": "Dec 5 (Sat)",
+      "opponent": "#2 Tarleton State",
+      "location": "Away",
+      "result": "",
+      "time": "2 PM (MT)",
       "conference": false
     }
   ],
@@ -175,6 +183,12 @@
   ],
   "news": [
     {
+      "title": "Griz out-dual Cardinals, earn 48-32 playoff win",
+      "url": "https://gogriz.com/news/2026/11/29/football-griz-out-dual-cardinals-earn-48-32-playoff-win",
+      "date": "Sun, 29 Nov 2026 00:30:00 MST",
+      "description": "MISSOULA – Montana opened the FCS playoffs with a gritty, back-and-forth, 48-32 victory over Incarnate Word in the first meeting between the two programs Saturday at Washington-Gri"
+    },
+    {
       "title": "Gillman, King named league MVPs as 15 Grizzlies earn All-Big Sky honors",
       "url": "https://gogriz.com/news/2026/11/25/football-gillman-king-named-league-mvps-as-15-grizzlies-earn-all-big-sky-honors",
       "date": "Wed, 25 Nov 2026 12:44:00 MST",
@@ -215,12 +229,6 @@
       "url": "https://gogriz.com/news/2026/11/20/football-support-eli4payton",
       "date": "Fri, 20 Nov 2026 08:16:00 MST",
       "description": ""
-    },
-    {
-      "title": "Grizzly Athletics launches the 406 Fund to support Montana-born athletes",
-      "url": "https://gogriz.com/news/2026/11/19/football-grizzly-athletics-launches-the-406-fund-to-support-montana-born-athletes",
-      "date": "Thu, 19 Nov 2026 10:38:00 MST",
-      "description": "MISSOULA – Grizzly Athletics has launched the 406 Fund, a new giving campaign to invest in student-athletes from the state of Montana, helping keep Montana talent in-state."
     }
   ],
   "depth_chart": {
@@ -374,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-11-29T00:33:29.761712+00:00"
+    "checked_at": "2026-11-29T07:56:28.681314+00:00"
   },
   "resources": [
     {
@@ -2938,22 +2946,22 @@
     "through": "Through current completed games",
     "team_summary": [
       {
-        "value": "8–4",
+        "value": "9–4",
         "label": "RECORD",
         "note": "2026"
       },
       {
-        "value": "44.0",
+        "value": "44.3",
         "label": "POINTS / GAME",
         "note": "Official game results"
       },
       {
-        "value": "503",
+        "value": "482",
         "label": "TOTAL OFFENSE",
         "note": "Yards per game"
       },
       {
-        "value": "386",
+        "value": "430",
         "label": "TOTAL DEFENSE",
         "note": "Yards allowed per game"
       }
