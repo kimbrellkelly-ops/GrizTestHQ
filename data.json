@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:39:27.009867+00:00",
+  "updated": "2026-12-22T10:45:06.702655+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-22T03:42:55.653227+00:00"
+    "checked_at": "2026-12-22T10:46:51.879212+00:00"
   },
   "resources": [
     {
@@ -2946,22 +2946,22 @@
     "through": "Through current completed games",
     "team_summary": [
       {
-        "value": "0–0",
+        "value": "9–5",
         "label": "RECORD",
         "note": "2026"
       },
       {
-        "value": "—",
+        "value": "44.6",
         "label": "POINTS / GAME",
         "note": "Official game results"
       },
       {
-        "value": "482",
+        "value": "502",
         "label": "TOTAL OFFENSE",
         "note": "Yards per game"
       },
       {
-        "value": "430",
+        "value": "418",
         "label": "TOTAL DEFENSE",
         "note": "Yards allowed per game"
       }
@@ -27538,7 +27538,7 @@
     "title": "WATCH – Montana State postgame press conference – Caden Dowler, Justin Lamson & Brent Vigen after 32-20 FCS semifinal win over Stephen F. Austin",
     "date": "Sun, 20 Dec 2026 08:54:24 +0000",
     "url": "https://skylinesportsmt.com/watch-montana-state-postgame-press-conference-caden-dowler-justin-lamson-brent-vigen-after-32-20-fcs-semifinal-win-over-stephen-f-austin/",
-    "youtube_id": ""
+    "youtube_id": "40zCo-oRcyg"
   },
   "fcs_scores_updated": "2026-09-15T21:46:21.427669+00:00"
 }
