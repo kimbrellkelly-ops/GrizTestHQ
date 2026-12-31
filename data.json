@@ -1,130 +1,114 @@
 {
-  "updated": "2026-12-31T11:37:25.248555+00:00",
+  "updated": "2026-12-31T18:58:44.309995+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
-    "record": "9-5",
-    "conference_record": "6-3",
-    "streak": "L14"
+    "record": "0-0",
+    "conference_record": "0-0",
+    "streak": "—"
   },
   "next_game": {
-    "opponent": "#2 Tarleton State",
-    "date": "Dec 5 (Sat)",
-    "time": "2 PM (MT)",
+    "opponent": "Weber State",
+    "date": "Aug 28 (Sat)",
+    "time": "TBD",
     "venue": "Away",
     "url": "https://gogriz.com/sports/football/schedule"
   },
   "schedule": [
     {
-      "date": "Aug 29 (Sat)",
-      "opponent": "Southern Utah",
-      "location": "Home",
-      "result": "W 28-21",
-      "time": "7 PM",
+      "date": "Aug 28 (Sat)",
+      "opponent": "Weber State",
+      "location": "Away",
+      "result": "",
+      "time": "TBD",
       "conference": true
     },
     {
-      "date": "Sep 5 (Sat)",
-      "opponent": "Drake",
+      "date": "Sep 4 (Sat)",
+      "opponent": "Lehigh",
       "location": "Home",
-      "result": "W 45-10",
-      "time": "1 PM",
+      "result": "",
+      "time": "TBD",
       "conference": false
     },
     {
-      "date": "Sep 12 (Sat)",
-      "opponent": "Utah Tech",
+      "date": "Sep 11 (Sat)",
+      "opponent": "Central Washington",
       "location": "Home",
-      "result": "W 35-14",
-      "time": "1 PM",
+      "result": "",
+      "time": "TBD",
       "conference": false
     },
     {
-      "date": "Sep 19 (Sat)",
-      "opponent": "Oregon State",
-      "location": "Away",
-      "result": "L 17-52",
-      "time": "9 PM (MT)",
+      "date": "Sep 18 (Sat)",
+      "opponent": "West Florida",
+      "location": "Home",
+      "result": "",
+      "time": "TBD",
       "conference": false
     },
     {
-      "date": "Sep 26 (Sat)",
-      "opponent": "#9 UC Davis",
-      "location": "Away",
-      "result": "W 62-22",
-      "time": "8 PM (MT)",
-      "conference": true
-    },
-    {
-      "date": "Oct 3 (Sat)",
-      "opponent": "Northern Colorado",
+      "date": "Sep 25 (Sat)",
+      "opponent": "Cal Poly",
       "location": "Home",
-      "result": "W 36-14",
-      "time": "2 PM",
+      "result": "",
+      "time": "TBD",
       "conference": true
     },
     {
-      "date": "Oct 10 (Sat)",
-      "opponent": "#13 Northern Arizona",
-      "location": "Away",
-      "result": "L 44-49",
-      "time": "3 PM (MT)",
-      "conference": true
-    },
-    {
-      "date": "Oct 17 (Sat)",
+      "date": "Oct 2 (Sat)",
       "opponent": "Idaho",
-      "location": "Home",
-      "result": "L 35-42",
-      "time": "1 PM",
+      "location": "Away",
+      "result": "",
+      "time": "TBD",
       "conference": true
     },
     {
-      "date": "Oct 31 (Sat)",
+      "date": "Oct 9 (Sat)",
+      "opponent": "Idaho State",
+      "location": "Away",
+      "result": "",
+      "time": "TBD",
+      "conference": true
+    },
+    {
+      "date": "Oct 16 (Sat)",
       "opponent": "Eastern Washington",
-      "location": "Away",
-      "result": "W 42-33",
-      "time": "2 PM (MT)",
+      "location": "Home",
+      "result": "",
+      "time": "TBD",
       "conference": true
     },
     {
-      "date": "Nov 7 (Sat)",
+      "date": "Oct 23 (Sat)",
       "opponent": "Portland State",
-      "location": "Home",
-      "result": "W 57-24",
-      "time": "1 PM",
-      "conference": true
-    },
-    {
-      "date": "Nov 14 (Sat)",
-      "opponent": "#21 Idaho State",
-      "location": "Home",
-      "result": "W 38-30",
-      "time": "8:30 PM",
-      "conference": true
-    },
-    {
-      "date": "Nov 21 (Sat)",
-      "opponent": "#2 Montana State",
       "location": "Away",
-      "result": "L 16-42",
-      "time": "Noon",
+      "result": "",
+      "time": "TBD",
       "conference": true
     },
     {
-      "date": "Nov 28 (Sat)",
-      "opponent": "Incarnate Word",
+      "date": "Nov 6 (Sat)",
+      "opponent": "Northern Arizona",
       "location": "Home",
-      "result": "W 48-32",
-      "time": "6 PM",
+      "result": "",
+      "time": "TBD",
+      "conference": true
+    },
+    {
+      "date": "Nov 13 (Sat)",
+      "opponent": "Utah Tech",
+      "location": "Away",
+      "result": "",
+      "time": "TBD",
       "conference": false
     },
     {
-      "date": "Dec 5 (Sat)",
-      "opponent": "#2 Tarleton State",
-      "location": "Away",
-      "result": "L 14-49",
-      "time": "2 PM (MT)",
-      "conference": false
+      "date": "Nov 20 (Sat)",
+      "opponent": "Montana State",
+      "location": "Home",
+      "result": "",
+      "time": "TBD",
+      "conference": true
     }
   ],
   "coaches_poll": [
@@ -382,7 +366,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-31T11:38:16.673796+00:00"
+    "checked_at": "2026-12-31T18:59:31.713126+00:00"
   },
   "resources": [
     {
@@ -2946,12 +2930,12 @@
     "through": "Through current completed games",
     "team_summary": [
       {
-        "value": "9–5",
+        "value": "0–0",
         "label": "RECORD",
         "note": "2026"
       },
       {
-        "value": "44.6",
+        "value": "—",
         "label": "POINTS / GAME",
         "note": "Official game results"
       },
@@ -27538,7 +27522,7 @@
     "title": "WATCH – Montana State postgame press conference – Caden Dowler, Justin Lamson & Brent Vigen after 32-20 FCS semifinal win over Stephen F. Austin",
     "date": "Sun, 20 Dec 2026 08:54:24 +0000",
     "url": "https://skylinesportsmt.com/watch-montana-state-postgame-press-conference-caden-dowler-justin-lamson-brent-vigen-after-32-20-fcs-semifinal-win-over-stephen-f-austin/",
-    "youtube_id": "40zCo-oRcyg"
+    "youtube_id": ""
   },
   "fcs_scores_updated": "2026-09-15T21:46:21.427669+00:00"
 }
